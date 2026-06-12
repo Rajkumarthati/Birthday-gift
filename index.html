@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Mummy ❤️</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Segoe UI,sans-serif}
+body{background:linear-gradient(135deg,#180024,#4b0082,#7b2cbf);color:white;overflow-x:hidden}
+.hero{height:100vh;position:relative;overflow:hidden}
+.slide{position:absolute;width:100%;height:100%;object-fit:cover;opacity:0;animation:slideShow 40s infinite}
+.slide:nth-child(1){animation-delay:0s}.slide:nth-child(2){animation-delay:4s}.slide:nth-child(3){animation-delay:8s}.slide:nth-child(4){animation-delay:12s}.slide:nth-child(5){animation-delay:16s}.slide:nth-child(6){animation-delay:20s}.slide:nth-child(7){animation-delay:24s}.slide:nth-child(8){animation-delay:28s}.slide:nth-child(9){animation-delay:32s}.slide:nth-child(10){animation-delay:36s}
+@keyframes slideShow{0%,8%{opacity:0}10%,18%{opacity:1}20%,100%{opacity:0}}
+.overlay{position:absolute;inset:0;background:rgba(0,0,0,.45);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+.countdown{display:flex;gap:15px;margin-top:20px;flex-wrap:wrap}
+.time-box{background:rgba(255,255,255,.15);padding:15px;border-radius:15px;min-width:90px}
+.time-box span{display:block;font-size:2rem}
+.locked{display:none}
+.unlock-message{text-align:center;padding:50px 20px;margin:20px;background:rgba(255,255,255,.1);border-radius:20px}
+.section{padding:60px 20px;max-width:1200px;margin:auto}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:15px}
+.gallery img{width:100%;height:320px;object-fit:cover;border-radius:15px}
+.gift{text-align:center;font-size:100px;cursor:pointer}
+#surprise{display:none}
+.heart{position:fixed;bottom:-50px;animation:floatUp linear forwards}
+@keyframes floatUp{from{transform:translateY(0)}to{transform:translateY(-110vh);opacity:0}}
+</style>
+</head>
+<body>
+<div id="lockedMessage" class="unlock-message">
+🔒 Special Birthday Surprise For Mummy 💜<br><br>
+Love Letter 💌 • Memories 📸 • Gift 🎁<br><br>
+Unlocks on 12 July 2026<br><br>
+Love, Nanna ❤️
+</div>
+
+<audio autoplay loop><source src="song.mp3" type="audio/mpeg"></audio>
+
+<section class="hero">
+<img src="photo1.jpg" class="slide"><img src="photo2.jpg" class="slide"><img src="photo3.jpg" class="slide"><img src="photo4.jpg" class="slide"><img src="photo5.jpg" class="slide"><img src="photo6.jpg" class="slide"><img src="photo7.jpg" class="slide"><img src="photo8.jpg" class="slide"><img src="photo9.jpg" class="slide"><img src="photo10.jpg" class="slide">
+<div class="overlay">
+<h1>Happy Birthday My Love ❤️</h1>
+<h2>To My Beautiful Mummy 💜</h2>
+<p>Forever Yours, Nanna ❤️</p>
+<div class="countdown">
+<div class="time-box"><span id="days">0</span>Days</div>
+<div class="time-box"><span id="hours">0</span>Hours</div>
+<div class="time-box"><span id="minutes">0</span>Minutes</div>
+<div class="time-box"><span id="seconds">0</span>Seconds</div>
+</div>
+</div>
+</section>
+
+<section class="section locked" id="letterSection">
+<h2>My Letter To You 💌</h2>
+<p>My Dearest Mummy ❤️,
+
+Today is not just your birthday. It is the day the most precious person in my life came into this world.
+
+There are countless things I want to tell you, but even a thousand words would never be enough to express how much you mean to me.
+
+You came into my life and changed it in the most beautiful way. Your smile brightens my darkest days, your voice brings peace to my heart, and your presence makes every moment special. No matter how difficult life becomes, just thinking about you gives me strength and happiness.
+
+Thank you for every laugh we shared, every memory we created, every time you stood by me, and every little moment that made our journey beautiful. Some memories may fade with time, but the memories I have with you will always remain close to my heart.
+
+When I look at you, I don't just see the person I love. I see my best friend, my happiness, my comfort, my inspiration, and the person with whom I want to create countless more memories.
+
+On your special day, I pray that your life is filled with endless happiness, good health, success, peace, and all the love your heart can hold. You deserve every beautiful thing this world has to offer.
+
+No matter where life takes us, one thing will never change — my love, respect, and care for you.
+
+Thank you for being you.
+Thank you for being my Mummy.
+Thank you for being the most beautiful part of my life.
+
+Happy Birthday, My Love. 💜
+
+May your smile never fade,
+May your dreams always come true,
+And may your heart always be as beautiful as it is today.
+
+        <br><br>
+        Forever Yours,<br>
+        <strong>Nanna ❤️</strong>
+    </div>
+</section>
+
+<section class="section locked" id="gallerySection">
+<h2>Beautiful Memories 📸</h2>
+<div class="gallery">
+<div class="gallery">
+<img src="photo1.jpg">
+<img src="photo2.jpg">
+<img src="photo3.jpg">
+<img src="photo4.jpg">
+<img src="photo5.jpg">
+<img src="photo6.jpg">
+<img src="photo7.jpg">
+<img src="photo8.jpg">
+<img src="photo9.jpg">
+<img src="photo10.jpg">
+
+<img src="photo11.jpg">
+<img src="photo12.jpg">
+<img src="photo13.jpg">
+<img src="photo14.jpg">
+<img src="photo15.jpg">
+<img src="photo16.jpg">
+<img src="photo17.jpg">
+<img src="photo18.jpg">
+<img src="photo19.jpg">
+<img src="photo20.jpg">
+</div> </section>
+
+<section class="section locked" id="giftSection">
+<h2>Special Surprise 🎁</h2>
+<div class="gift" onclick="document.getElementById('surprise').style.display='block'">🎁</div>
+<div id="surprise">
+
+<h2>For My Beautiful Mummy ❤️</h2>
+
+<img src="dad-mummy.jpg"
+style="
+width:100%;
+max-width:500px;
+display:block;
+margin:20px auto;
+border-radius:20px;
+">
+
+<p style="line-height:2;font-size:20px;">
+
+హ్యాపీ బర్త్‌డే నా చిన్న కూతురు... ❤️
+
+నాకు నిన్ను ఎప్పుడూ సంతోషంగా చూసుకోవాలి, నీకు నచ్చిన ప్రతి చిన్న కోరికను తీర్చాలి అని చాలా కలలు కన్నాను. కానీ కొన్ని పరిస్థితుల వల్ల నీతో సరిగ్గా గడపలేకపోయాను. అన్నీ బాగుపడిన తర్వాత నిన్ను ఇంకా మంచిగా చూసుకోవాలి అనుకునేలోపే పూర్తిగా దూరం అయ్యాను. 😭
+
+చాలా సార్లు ఆలోచిస్తుంటాను... ఇలా దూరం అయ్యే పరిస్థితి ఎందుకు వచ్చిందో నాకు ఇప్పటికీ అర్థం కాదు. కానీ ఒక విషయం మాత్రం నిజం, నువ్వంటే నాకు ప్రాణం రా. ❤️
+
+నువ్వు నా జీవితంలో ఎంతో విలువైన వ్యక్తివి. నీ నవ్వు చూస్తే నా మనసు నిండిపోతుంది. నీ సంతోషమే నాకు ఎంతో ముఖ్యం. నువ్వంటే నాకెంత ప్రేమో మాటల్లో చెప్పలేను.
+
+జన్మదిన శుభాకాంక్షలు నా బంగారం. ఎప్పుడూ సంతోషంగా, ఆరోగ్యంగా ఉండాలి. నీ జీవితంలో ఆనందం, ప్రేమ, విజయాలు ఎల్లప్పుడూ నిండుగా ఉండాలని కోరుకుంటున్నాను. ❤️🎂
+
+ఎంత దూరంలో ఉన్నా, నా ప్రేమ మాత్రం ఎప్పటికీ నీతోనే ఉంటుంది. ❤️
+
+హ్యాపీ బర్త్‌డే నా బంగారం... నా చిన్న కూతురు... ❤️🎂
+</p>
+
+</div>
+</section>
+
+<script>
+const birthday = new Date("July 12, 2026 00:00:00").getTime();
+function updateCountdown(){
+const now=new Date().getTime();
+const distance=birthday-now;
+if(distance<=0){
+lockedMessage.style.display='none';
+letterSection.style.display='block';
+gallerySection.style.display='block';
+giftSection.style.display='block';
+return;
+}
+days.innerHTML=Math.floor(distance/(1000*60*60*24));
+hours.innerHTML=Math.floor((distance%(1000*60*60*24))/(1000*60*60));
+minutes.innerHTML=Math.floor((distance%(1000*60*60))/(1000*60));
+seconds.innerHTML=Math.floor((distance%(1000*60))/1000);
+}
+setInterval(updateCountdown,1000);updateCountdown();
+function createHeart(){
+let h=document.createElement('div');
+h.className='heart';h.innerHTML='💜';
+h.style.left=Math.random()*100+'vw';
+h.style.fontSize=(20+Math.random()*30)+'px';
+h.style.animationDuration=(4+Math.random()*4)+'s';
+document.body.appendChild(h);
+setTimeout(()=>h.remove(),8000);
+}
+setInterval(createHeart,300);
+</script>
+</body></html>
